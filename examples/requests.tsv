@@ -1,0 +1,8 @@
+request	asset	mode	width	height	format
+thumb	hero	crop	320	320	webp
+mobile	hero	fit	640	640	webp
+tablet	hero	fit	640	800	webp
+brand	logo	fit	1440	440	png
+social	portrait	crop	1200	630	jpg
+card	hero	crop	600	400	webp
+article	hero	fit	600	400	webp
